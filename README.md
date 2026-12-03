@@ -135,7 +135,7 @@ Evaluates conformal uncertainty, selective prediction, OOD detection, and extern
 
 Co-developed a Tensor-Train extension of DoRA that preserves magnitude–direction adaptation while compressing the directional factors.
 
-The study reports **72.30%** seven-task average on LLaMA-7B using **5.35M trainable parameters**.
+Achieves a **72.30%** seven-task average on LLaMA-7B with **5.35M trainable parameters**.
 
 *Preprint* · [Paper](https://arxiv.org/abs/2609.25058) · [Project](https://github.com/mhasan96/ChainDoRA) · [Collaborator repository](https://github.com/AshfakYeafi/Chain-DoRA)
 
