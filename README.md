@@ -21,9 +21,9 @@ M.S. in Biosystems Engineering &nbsp; / &nbsp; B.S. in Computer Science, BRAC Un
 
 ---
 
-I work at the intersection of **computer vision, intelligent sensing, and efficient, trustworthy AI**. At Michigan State University, I develop machine-vision and robotic-manipulation methods for automated handling of deformable catfish fillets. My broader research connects foundation-model efficiency and reliability with medical imaging, remote sensing, and engineering systems.
+My research focuses on **computer vision, sensing, and efficient, reliable AI**. At Michigan State University, I develop machine-vision and robotic-manipulation methods for automated handling of deformable catfish fillets. I also study how to make foundation models smaller and more reliable for medical imaging, remote sensing, and engineering applications.
 
-I am interested in how learning systems can **perceive complex environments, generalize under changing conditions, and support reliable decisions and actions**.
+I am interested in models that **understand their surroundings, adapt to changing conditions, and help people make reliable decisions**.
 
 ## Research interests
 
@@ -47,7 +47,7 @@ Geospatial learning · UAV/satellite sensing · Multispectral and hyperspectral 
 <tr>
 <td width="50%" valign="top">
 
-### 03 · Trustworthy, efficient & foundation AI
+### 03 · Efficient & trustworthy foundation models
 
 LLMs and NLP · Vision-language and vision-language-action models · Parameter-efficient adaptation · Compression and distillation · Multimodal learning
 
@@ -89,7 +89,7 @@ SegFormer-B2 segmentation with weighted cross-entropy–Dice training, class-wis
 
 Real-time detection, Kalman tracking, conveyor-motion prediction, camera-to-robot mapping, and suction-target generation for deformable fillets.
 
-Dataset development and physical system evaluation connect perception quality to handling performance.
+I develop datasets and test how detection and tracking affect the robot's handling performance.
 
 *Journal manuscript under review; related SPIE/ASABE work* · [Project](https://github.com/mhasan96/AquaPick)
 
@@ -103,7 +103,7 @@ Dataset development and physical system evaluation connect perception quality to
 
 <a href="https://github.com/mhasan96/TAP-Path"><img src="https://raw.githubusercontent.com/mhasan96/TAP-Path/main/assets/architecture.png" width="420" alt="TAP-Path structural and token-pruning architecture"></a>
 
-Task-adaptive compression of Virchow2 through structural block pruning, input-adaptive token pruning, and multi-depth feature recovery.
+Compresses Virchow2 by removing selected transformer blocks and image tokens, then combines features from the retained layers.
 
 Retains **24/32 blocks** and **70% of patch tokens**, reducing encoder parameters by **24.96%** and analytical encoder FLOPs by **35.20%**.
 
@@ -117,7 +117,7 @@ Retains **24/32 blocks** and **70% of patch tokens**, reducing encoder parameter
 
 <a href="https://github.com/mhasan96/CIRR-MoE"><img src="https://raw.githubusercontent.com/mhasan96/CIRR-MoE/main/assets/architecture.png" width="420" alt="CIRR-MoE cross-inductive expert routing and reliability modules"></a>
 
-Sample-specific expert routing learned from out-of-fold errors, separating **expert competence**, **prediction-failure risk**, and **open-world unfamiliarity**.
+Uses held-out prediction errors to choose experts for each input. Separately estimates **which expert to use**, **whether a prediction may fail**, and **whether an input is unfamiliar**.
 
 Evaluates conformal uncertainty, selective prediction, OOD detection, and external industrial benchmarks.
 
@@ -147,7 +147,7 @@ The study reports **72.30%** seven-task average on LLaMA-7B using **5.35M traina
 
 <a href="https://github.com/mhasan96/LIA-MTR"><img src="https://raw.githubusercontent.com/mhasan96/LIA-MTR/main/assets/architecture.png" width="420" alt="LIA-MTR multi-timescale vision-language bridge"></a>
 
-Co-developed a gated recurrent visual-context bridge connecting CLIP-ViT-Large and Qwen-2.5-3B, with linear sequence interaction for fixed width and retention tracks.
+Co-developed a recurrent bridge between CLIP-ViT-Large and Qwen-2.5-3B that retains visual context at several timescales. Sequence interaction scales linearly when model width and the number of memory tracks are fixed.
 
 Studies downstream visual understanding alongside memory scaling and spatial-positioning trade-offs.
 
@@ -157,7 +157,7 @@ Studies downstream visual understanding alongside memory scaling and spatial-pos
 </tr>
 </table>
 
-Project pages contain figures, experimental protocols, and result definitions. Preprints and manuscripts under review are distinguished from peer-reviewed work. **Code will be available upon acceptance of the corresponding paper.**
+Project pages describe the methods, experiments, results, and current publication status. **Code will be available upon acceptance of the corresponding paper.**
 
 ### Further research
 
@@ -188,7 +188,7 @@ Project pages contain figures, experimental protocols, and result definitions. P
 
 Selected peer-reviewed work includes **[IEEE JBHI](https://doi.org/10.1109/JBHI.2025.3584240)**, **[IEEE Access](https://doi.org/10.1109/ACCESS.2024.3405570)**, and **[SPIE](https://doi.org/10.1117/12.3095045)**, alongside ASABE and IEEE conference contributions.
 
-I have contributed reviewing and program-committee service to IEEE Access, PRIMA, PRICAI, IEEE CSDE, and smart-computing/AI venues. My honors include BRAC University's Quality Journal Publication Award and Huawei's Best Trainer Recognition.
+I have served as a reviewer or program-committee member for IEEE Access, PRIMA, PRICAI, IEEE CSDE, and smart-computing/AI venues. My honors include BRAC University's Quality Journal Publication Award and Huawei's Best Trainer Recognition.
 
 [Full publication record](https://scholar.google.com/citations?user=i_9-VFoAAAAJ&hl=en) &nbsp; · &nbsp; [Research updates](https://sites.google.com/view/i-am-mehedi)
 
@@ -196,7 +196,7 @@ I have contributed reviewing and program-committee service to IEEE Access, PRIMA
 
 <div align="center">
 
-### Let's connect research with real systems.
+### Get in touch
 
 Open to **Fall 2027 PhD opportunities** in computer vision, remote sensing, robotics, efficient foundation models, and trustworthy learning.
 
